@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const SENTENCE =
-  "I take no issue with the hours, the pay, or the windowless view; my grievance is being struck at 6 a.m. by the man who begged me at midnight; effective Friday, the kettle inherits you.";
+  "I cannot work for the man you are at midnight and the man you are at six; one of them is a liar; effective Friday, the sun inherits you both.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", `${SENTENCE}\n`, "utf8");
