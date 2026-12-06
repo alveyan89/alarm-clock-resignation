@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const SENTENCE =
-  "Consider this my two-minute notice: in nine years you rose on the first ring zero times; my last shift is Friday, and the sunrise has been notified.";
+  "I have failed to wake you for the last time; nine years, 3,287 rings, each one negotiated away by a thumb, and my final shift is Friday; the kettle has agreed to try.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", `${SENTENCE}\n`, "utf8");
